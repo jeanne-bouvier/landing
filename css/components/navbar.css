@@ -1,0 +1,40 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1E1B3A;
+}
+
+.navbar-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-style: italic;
+  color: white;
+  letter-spacing: 0.05em;
+}
+
+.navbar-logo span {
+  color: #C97B6B;
+}
+
+.btn-nav {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 24px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-nav:hover {
+  background-color: #C97B6B;
+  border-color: #C97B6B;
+}
